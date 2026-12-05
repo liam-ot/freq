@@ -1,0 +1,13 @@
+[package]
+name = "hft-system"
+version = "0.1.0"
+edition = "2024"
+authors = ["liam"]
+
+[dependencies]
+tokio = {version = "1.54.1", features = ["net", "rt"]}
+tokio-websockets = {version = "0.13.3", features = ["server", "aws_lc_rs"]}
+futures = "0.3.34"
+futures-util = {version = "0.3", features = ["sink"]}
+barter = "0.14.0"
+ibapi = { version = "5.8", default-features = false, features = ["sync", "async"] }
