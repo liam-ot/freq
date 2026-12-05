@@ -1,5 +1,5 @@
 # Freq
-A high frequency testing and trading software for paper trading, back testing, and live trading with the IBKR TWS software.
+A high frequency trading software for paper trading, back testing, and live trading with the IBKR TWS software.
 
 ## Roadmap
  - [ ] Basic paper trading functionality - CLI only
